@@ -57,9 +57,10 @@
 	    }
 	],
 	"r2_buckets": [
-		{
-			"binding": "PRODUCT_FILES"
-		}
+	    {
+	        "binding": "PRODUCT_FILES",
+	        "bucket_name": "noteplanner-files"
+	    }
 	],
 	"triggers": {
 		"crons": ["0 0 * * 1", "*/5 * * * *", "0 0 * * *"]
