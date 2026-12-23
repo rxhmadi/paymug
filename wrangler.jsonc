@@ -49,10 +49,12 @@
 	 * Wrangler provisions and binds resources independently for every fork.
 	 */
 	"d1_databases": [
-		{
-			"binding": "DB",
-			"migrations_dir": "drizzle"
-		}
+	    {
+	        "binding": "DB",
+	        "database_name": "noteplanner-db",
+	        "database_id": "a23e2656-ed08-4900-b85b-ce03f5d9e5c0",
+	        "migrations_dir": "drizzle"
+	    }
 	],
 	"r2_buckets": [
 		{
