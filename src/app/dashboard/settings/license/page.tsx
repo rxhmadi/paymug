@@ -1,6 +1,7 @@
 import { LicenseSettings } from "@/components/dashboard/LicenseSettings";
 import { dashboardPageClass } from "@/components/dashboard/dashboard.styles";
 import { getAppLicenseStatus } from "@/lib/app-license";
+export const dynamic = "force-dynamic";
 
 export default async function LicenseSettingsPage() {
   return (
